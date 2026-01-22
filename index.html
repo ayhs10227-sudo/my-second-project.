@@ -1,0 +1,1274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THE Shop - Premium E-commerce Store</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Modern e-commerce store with fashion, electronics, home goods, and more. Premium products at competitive prices.">
+    <meta name="keywords" content="fashion, electronics, shopping, ecommerce, clothing, gadgets">
+    <meta name="author" content="THE Shop">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="THE Shop - Premium Online Store">
+    <meta property="og:description" content="Discover the latest fashion trends and electronics at amazing prices">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://theshop.com">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="master.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="https://via.placeholder.com/32x32/2563eb/ffffff?text=TS" type="image/x-icon">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="preloader-content">
+            <div class="logo-loader">
+                <img src="https://via.placeholder.com/120x120/2563eb/ffffff?text=THE+SHOP" alt="THE Shop">
+            </div>
+            <div class="spinner">
+                <div class="spinner-circle"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <!-- Top Bar -->
+        <div class="top-bar">
+            <div class="container">
+                <div class="top-bar-content">
+                    <!-- Social Media -->
+                    <div class="social-media">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                    
+                    <!-- Top Links -->
+                    <div class="top-links">
+                        <div class="hot-deal">
+                            <i class="fas fa-fire"></i>
+                            <span>Hot Deal: Up to 50% OFF</span>
+                        </div>
+                        <a href="login.html" class="top-link">
+                            <i class="fas fa-sign-in-alt"></i>
+                            <span>Login</span>
+                        </a>
+                        <a href="register.html" class="top-link">
+                            <i class="fas fa-user-plus"></i>
+                            <span>Create Account</span>
+                        </a>
+                        <div class="currency-selector">
+                            <select id="currencySelect">
+                                <option value="USD">USD $</option>
+                                <option value="EUR">EUR €</option>
+                                <option value="GBP">GBP £</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Header -->
+        <div class="main-header">
+            <div class="container">
+                <div class="header-content">
+                    <!-- Logo -->
+                    <div class="logo">
+                        <a href="index.html" class="logo-link">
+                            <span class="logo-text">THE Shop</span>
+                        </a>
+                    </div>
+
+                    <!-- Search -->
+                    <div class="search-box">
+                        <form class="search-form">
+                            <div class="search-category">
+                                <select class="category-select">
+                                    <option value="">All Categories</option>
+                                    <option value="electronics">Electronics</option>
+                                    <option value="clothing">Clothing</option>
+                                    <option value="accessories">Accessories</option>
+                                    <option value="home">Home & Living</option>
+                                    <option value="beauty">Beauty</option>
+                                </select>
+                            </div>
+                            <input type="text" class="search-input" placeholder="Search for products..." required>
+                            <button type="submit" class="search-btn">
+                                <i class="fas fa-search"></i>
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- User Actions -->
+                    <div class="header-actions">
+                        <!-- Compare -->
+                        <a href="compare.html" class="action-link compare-link">
+                            <i class="fas fa-exchange-alt"></i>
+                            <span class="action-text">Compare</span>
+                        </a>
+                        
+                        <!-- Wishlist -->
+                        <a href="wishlist.html" class="action-link wishlist-link">
+                            <i class="fas fa-heart"></i>
+                            <span class="wishlist-count">3</span>
+                            <span class="action-text">Wishlist</span>
+                        </a>
+                        
+                        <!-- Cart -->
+                        <div class="cart-wrapper">
+                            <a href="cart.html" class="action-link cart-link">
+                                <i class="fas fa-shopping-cart"></i>
+                                <span class="cart-count">2</span>
+                                <span class="action-text">Cart</span>
+                                <span class="cart-total">$199.99</span>
+                            </a>
+                            <!-- Cart Dropdown -->
+                            <div class="cart-dropdown">
+                                <div class="cart-items">
+                                    <div class="cart-item">
+                                        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Product">
+                                        <div class="cart-item-info">
+                                            <h4>Men's Cotton T-Shirt</h4>
+                                            <div class="cart-item-price">
+                                                <span>1 x $45.99</span>
+                                            </div>
+                                        </div>
+                                        <button class="remove-item"><i class="fas fa-times"></i></button>
+                                    </div>
+                                    <div class="cart-item">
+                                        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Product">
+                                        <div class="cart-item-info">
+                                            <h4>Wireless Headphones</h4>
+                                            <div class="cart-item-price">
+                                                <span>1 x $89.99</span>
+                                            </div>
+                                        </div>
+                                        <button class="remove-item"><i class="fas fa-times"></i></button>
+                                    </div>
+                                </div>
+                                <div class="cart-footer">
+                                    <div class="cart-total">
+                                        <span>Subtotal:</span>
+                                        <span class="total-price">$135.98</span>
+                                    </div>
+                                    <div class="cart-buttons">
+                                        <a href="cart.html" class="btn btn-outline">View Cart</a>
+                                        <a href="checkout.html" class="btn btn-primary">Checkout</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- User Menu -->
+                        <div class="user-menu">
+                            <button class="user-btn">
+                                <i class="fas fa-user"></i>
+                            </button>
+                            <div class="user-dropdown">
+                                <a href="profile.html"><i class="fas fa-user-circle"></i> My Profile</a>
+                                <a href="orders.html"><i class="fas fa-shopping-bag"></i> My Orders</a>
+                                <a href="addresses.html"><i class="fas fa-map-marker-alt"></i> Addresses</a>
+                                <hr>
+                                <a href="logout.html" class="logout-link"><i class="fas fa-sign-out-alt"></i> Logout</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mobile Menu Toggle -->
+                    <button class="mobile-menu-toggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Navigation -->
+        <nav class="main-navigation">
+            <div class="container">
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link active">
+                            <i class="fas fa-home"></i>
+                            Home
+                        </a>
+                    </li>
+                    
+                    <li class="nav-item mega-menu-item">
+                        <a href="javascript:void(0)" class="nav-link">
+                            <i class="fas fa-male"></i>
+                            Men's
+                            <i class="fas fa-chevron-down"></i>
+                        </a>
+                        <div class="mega-menu">
+                            <div class="mega-menu-content">
+                                <div class="mega-menu-section">
+                                    <h4 class="mega-menu-title">Clothing</h4>
+                                    <ul class="mega-menu-list">
+                                        <li><a href="category.html">Shirts</a></li>
+                                        <li><a href="category.html">T-Shirts</a></li>
+                                        <li><a href="category.html">Jeans</a></li>
+                                        <li><a href="category.html">Jackets</a></li>
+                                        <li><a href="category.html">Activewear</a></li>
+                                    </ul>
+                                </div>
+                                
+                                <div class="mega-menu-section">
+                                    <h4 class="mega-menu-title">Footwear</h4>
+                                    <ul class="mega-menu-list">
+                                        <li><a href="category.html">Sneakers</a></li>
+                                        <li><a href="category.html">Formal Shoes</a></li>
+                                        <li><a href="category.html">Sandals</a></li>
+                                        <li><a href="category.html">Boots</a></li>
+                                    </ul>
+                                </div>
+                                
+                                <div class="mega-menu-section">
+                                    <h4 class="mega-menu-title">Accessories</h4>
+                                    <ul class="mega-menu-list">
+                                        <li><a href="category.html">Watches</a></li>
+                                        <li><a href="category.html">Sunglasses</a></li>
+                                        <li><a href="category.html">Bags</a></li>
+                                        <li><a href="category.html">Jewelry</a></li>
+                                    </ul>
+                                </div>
+                                
+                                <div class="mega-menu-banner">
+                                    <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Men's Collection">
+                                    <div class="banner-content">
+                                        <h4>Summer Sale</h4>
+                                        <p>Up to 50% OFF</p>
+                                        <a href="category.html" class="btn btn-sm">Shop Now</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    
+                    <li class="nav-item mega-menu-item">
+                        <a href="javascript:void(0)" class="nav-link">
+                            <i class="fas fa-female"></i>
+                            Women's
+                            <i class="fas fa-chevron-down"></i>
+                        </a>
+                        <div class="mega-menu">
+                            <div class="mega-menu-content">
+                                <div class="mega-menu-section">
+                                    <h4 class="mega-menu-title">Dresses</h4>
+                                    <ul class="mega-menu-list">
+                                        <li><a href="category.html">Evening Dresses</a></li>
+                                        <li><a href="category.html">Casual Dresses</a></li>
+                                        <li><a href="category.html">Summer Dresses</a></li>
+                                        <li><a href="category.html">Wedding Dresses</a></li>
+                                    </ul>
+                                </div>
+                                
+                                <div class="mega-menu-section">
+                                    <h4 class="mega-menu-title">Clothing</h4>
+                                    <ul class="mega-menu-list">
+                                        <li><a href="category.html">Tops</a></li>
+                                        <li><a href="category.html">Pants</a></li>
+                                        <li><a href="category.html">Jackets</a></li>
+                                        <li><a href="category.html">Lingerie</a></li>
+                                    </ul>
+                                </div>
+                                
+                                <div class="mega-menu-section">
+                                    <h4 class="mega-menu-title">Beauty</h4>
+                                    <ul class="mega-menu-list">
+                                        <li><a href="category.html">Perfumes</a></li>
+                                        <li><a href="category.html">Makeup</a></li>
+                                        <li><a href="category.html">Skincare</a></li>
+                                        <li><a href="category.html">Haircare</a></li>
+                                    </ul>
+                                </div>
+                                
+                                <div class="mega-menu-banner">
+                                    <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Women's Collection">
+                                    <div class="banner-content">
+                                        <h4>New Collection</h4>
+                                        <p>Latest Fashion Trends</p>
+                                        <a href="category.html" class="btn btn-sm">Discover</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    
+                    <li class="nav-item mega-menu-item">
+                        <a href="javascript:void(0)" class="nav-link">
+                            <i class="fas fa-child"></i>
+                            Kids
+                            <i class="fas fa-chevron-down"></i>
+                        </a>
+                        <div class="mega-menu">
+                            <div class="mega-menu-content">
+                                <div class="mega-menu-section">
+                                    <h4 class="mega-menu-title">Boys</h4>
+                                    <ul class="mega-menu-list">
+                                        <li><a href="category.html">T-Shirts</a></li>
+                                        <li><a href="category.html">Shorts</a></li>
+                                        <li><a href="category.html">Shoes</a></li>
+                                        <li><a href="category.html">Toys</a></li>
+                                    </ul>
+                                </div>
+                                
+                                <div class="mega-menu-section">
+                                    <h4 class="mega-menu-title">Girls</h4>
+                                    <ul class="mega-menu-list">
+                                        <li><a href="category.html">Dresses</a></li>
+                                        <li><a href="category.html">Skirts</a></li>
+                                        <li><a href="category.html">Shoes</a></li>
+                                        <li><a href="category.html">Dolls</a></li>
+                                    </ul>
+                                </div>
+                                
+                                <div class="mega-menu-section">
+                                    <h4 class="mega-menu-title">Baby</h4>
+                                    <ul class="mega-menu-list">
+                                        <li><a href="category.html">Onesies</a></li>
+                                        <li><a href="category.html">Bodysuits</a></li>
+                                        <li><a href="category.html">Accessories</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    
+                    <li class="nav-item">
+                        <a href="electronics.html" class="nav-link">
+                            <i class="fas fa-tv"></i>
+                            Electronics
+                        </a>
+                    </li>
+                    
+                    <li class="nav-item">
+                        <a href="home-living.html" class="nav-link">
+                            <i class="fas fa-home"></i>
+                            Home & Living
+                        </a>
+                    </li>
+                    
+                    <li class="nav-item">
+                        <a href="deals.html" class="nav-link hot">
+                            <i class="fas fa-fire"></i>
+                            Hot Deals
+                        </a>
+                    </li>
+                    
+                    <li class="nav-item">
+                        <a href="contact.html" class="nav-link">
+                            <i class="fas fa-phone"></i>
+                            Contact
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Mobile Navigation -->
+    <div class="mobile-navigation">
+        <div class="mobile-nav-header">
+            <div class="logo">
+                <img src="https://via.placeholder.com/120x40/2563eb/ffffff?text=THE+SHOP" alt="THE Shop">
+            </div>
+            <button class="close-mobile-nav">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="mobile-nav-content">
+            <!-- Mobile menu items will be loaded here -->
+        </div>
+    </div>
+    <div class="mobile-nav-overlay"></div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Hero Slider -->
+        <section class="hero-slider">
+            <div class="slider-container">
+                <div class="slider-wrapper">
+                    <!-- Slide 1 -->
+                    <div class="slide active" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1445205170230-053b83016050?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80');">
+                        <div class="container">
+                            <div class="slide-content">
+                                <span class="slide-tag">Limited Offer</span>
+                                <h1 class="slide-title">Summer Collection 2024</h1>
+                                <p class="slide-desc">Discover the latest fashion trends at unbeatable prices</p>
+                                <div class="slide-price">
+                                    <span class="old-price">$499</span>
+                                    <span class="new-price">$299</span>
+                                </div>
+                                <a href="category.html" class="btn btn-primary btn-lg">
+                                    Shop Now
+                                    <i class="fas fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Slide 2 -->
+                    <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1523381210434-271e8be1f52b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80');">
+                        <div class="container">
+                            <div class="slide-content text-right">
+                                <span class="slide-tag">50% OFF</span>
+                                <h1 class="slide-title">Season End Sale</h1>
+                                <p class="slide-desc">Don't miss out on the best deals</p>
+                                <a href="deals.html" class="btn btn-outline-light btn-lg">
+                                    View Details
+                                    <i class="fas fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Slide 3 -->
+                    <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80');">
+                        <div class="container">
+                            <div class="slide-content text-center">
+                                <h1 class="slide-title">New Electronics Collection</h1>
+                                <p class="slide-desc">Latest gadgets with advanced technology</p>
+                                <a href="electronics.html" class="btn btn-primary btn-lg">
+                                    Browse Products
+                                    <i class="fas fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Slider Controls -->
+                <button class="slider-prev">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="slider-next">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+                
+                <!-- Slider Dots -->
+                <div class="slider-dots">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features -->
+        <section class="features-section">
+            <div class="container">
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-shipping-fast"></i>
+                        </div>
+                        <div class="feature-content">
+                            <h4>Fast Shipping</h4>
+                            <p>Delivery in 24-48 hours</p>
+                        </div>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <div class="feature-content">
+                            <h4>Secure Payment</h4>
+                            <p>Encrypted & secure payments</p>
+                        </div>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <div class="feature-content">
+                            <h4>24/7 Support</h4>
+                            <p>Round-the-clock customer service</p>
+                        </div>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-undo"></i>
+                        </div>
+                        <div class="feature-content">
+                            <h4>Easy Returns</h4>
+                            <p>Free returns within 14 days</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Categories -->
+        <section class="categories-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Featured Categories</h2>
+                    <p class="section-subtitle">Browse top products by category</p>
+                </div>
+                
+                <div class="categories-grid">
+                    <a href="category.html" class="category-card">
+                        <div class="category-image">
+                            <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Men's Fashion">
+                        </div>
+                        <div class="category-content">
+                            <h3>Men's Fashion</h3>
+                            <span>25 Products</span>
+                        </div>
+                    </a>
+                    
+                    <a href="category.html" class="category-card">
+                        <div class="category-image">
+                            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Women's Fashion">
+                        </div>
+                        <div class="category-content">
+                            <h3>Women's Fashion</h3>
+                            <span>32 Products</span>
+                        </div>
+                    </a>
+                    
+                    <a href="category.html" class="category-card">
+                        <div class="category-image">
+                            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Electronics">
+                        </div>
+                        <div class="category-content">
+                            <h3>Electronics</h3>
+                            <span>42 Products</span>
+                        </div>
+                    </a>
+                    
+                    <a href="category.html" class="category-card">
+                        <div class="category-image">
+                            <img src="https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Home & Living">
+                        </div>
+                        <div class="category-content">
+                            <h3>Home & Living</h3>
+                            <span>28 Products</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Products -->
+        <section class="products-section bg-light">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Featured Products</h2>
+                    <p class="section-subtitle">Best handpicked products for you</p>
+                </div>
+                
+                <div class="products-tabs">
+                    <div class="tabs-header">
+                        <button class="tab-btn active" data-tab="featured">Featured</button>
+                        <button class="tab-btn" data-tab="new">New Arrivals</button>
+                        <button class="tab-btn" data-tab="bestsellers">Bestsellers</button>
+                        <button class="tab-btn" data-tab="sale">On Sale</button>
+                    </div>
+                    
+                    <div class="tabs-content">
+                        <!-- Featured Products -->
+                        <div class="tab-pane active" id="featured">
+                            <div class="products-grid">
+                                <!-- Product Card 1 -->
+                                <div class="product-card">
+                                    <div class="product-badges">
+                                        <span class="badge badge-new">New</span>
+                                        <span class="badge badge-sale">-30%</span>
+                                    </div>
+                                    <div class="product-image">
+                                        <a href="product.html">
+                                            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Men's Cotton T-Shirt">
+                                        </a>
+                                        <div class="product-actions">
+                                            <button class="action-btn wishlist-btn" title="Add to Wishlist">
+                                                <i class="far fa-heart"></i>
+                                            </button>
+                                            <button class="action-btn quick-view-btn" title="Quick View">
+                                                <i class="far fa-eye"></i>
+                                            </button>
+                                            <button class="action-btn compare-btn" title="Compare">
+                                                <i class="fas fa-exchange-alt"></i>
+                                            </button>
+                                        </div>
+                                        <button class="btn btn-primary add-to-cart-btn">
+                                            <i class="fas fa-shopping-cart"></i>
+                                            Add to Cart
+                                        </button>
+                                    </div>
+                                    <div class="product-content">
+                                        <h3 class="product-title">
+                                            <a href="product.html">Men's Premium Cotton T-Shirt</a>
+                                        </h3>
+                                        <div class="product-price">
+                                            <span class="current-price">$45.99</span>
+                                            <span class="old-price">$65.99</span>
+                                        </div>
+                                        <div class="product-rating">
+                                            <div class="stars">
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="far fa-star"></i>
+                                            </div>
+                                            <span class="rating-count">(15)</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Product Card 2 -->
+                                <div class="product-card">
+                                    <div class="product-badges">
+                                        <span class="badge badge-hot">Hot</span>
+                                    </div>
+                                    <div class="product-image">
+                                        <a href="product.html">
+                                            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Wireless Headphones">
+                                        </a>
+                                        <div class="product-actions">
+                                            <button class="action-btn wishlist-btn" title="Add to Wishlist">
+                                                <i class="far fa-heart"></i>
+                                            </button>
+                                            <button class="action-btn quick-view-btn" title="Quick View">
+                                                <i class="far fa-eye"></i>
+                                            </button>
+                                            <button class="action-btn compare-btn" title="Compare">
+                                                <i class="fas fa-exchange-alt"></i>
+                                            </button>
+                                        </div>
+                                        <button class="btn btn-primary add-to-cart-btn">
+                                            <i class="fas fa-shopping-cart"></i>
+                                            Add to Cart
+                                        </button>
+                                    </div>
+                                    <div class="product-content">
+                                        <h3 class="product-title">
+                                            <a href="product.html">Wireless Bluetooth Headphones</a>
+                                        </h3>
+                                        <div class="product-price">
+                                            <span class="current-price">$89.99</span>
+                                        </div>
+                                        <div class="product-rating">
+                                            <div class="stars">
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star-half-alt"></i>
+                                            </div>
+                                            <span class="rating-count">(28)</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Product Card 3 -->
+                                <div class="product-card">
+                                    <div class="product-badges">
+                                        <span class="badge badge-sale">-25%</span>
+                                    </div>
+                                    <div class="product-image">
+                                        <a href="product.html">
+                                            <img src="https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Women's Summer Dress">
+                                        </a>
+                                        <div class="product-actions">
+                                            <button class="action-btn wishlist-btn" title="Add to Wishlist">
+                                                <i class="far fa-heart"></i>
+                                            </button>
+                                            <button class="action-btn quick-view-btn" title="Quick View">
+                                                <i class="far fa-eye"></i>
+                                            </button>
+                                            <button class="action-btn compare-btn" title="Compare">
+                                                <i class="fas fa-exchange-alt"></i>
+                                            </button>
+                                        </div>
+                                        <button class="btn btn-primary add-to-cart-btn">
+                                            <i class="fas fa-shopping-cart"></i>
+                                            Add to Cart
+                                        </button>
+                                    </div>
+                                    <div class="product-content">
+                                        <h3 class="product-title">
+                                            <a href="product.html">Women's Floral Summer Dress</a>
+                                        </h3>
+                                        <div class="product-price">
+                                            <span class="current-price">$59.99</span>
+                                            <span class="old-price">$79.99</span>
+                                        </div>
+                                        <div class="product-rating">
+                                            <div class="stars">
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="far fa-star"></i>
+                                            </div>
+                                            <span class="rating-count">(32)</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Product Card 4 -->
+                                <div class="product-card">
+                                    <div class="product-badges">
+                                        <span class="badge badge-new">New</span>
+                                    </div>
+                                    <div class="product-image">
+                                        <a href="product.html">
+                                            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Smart Watch">
+                                        </a>
+                                        <div class="product-actions">
+                                            <button class="action-btn wishlist-btn" title="Add to Wishlist">
+                                                <i class="far fa-heart"></i>
+                                            </button>
+                                            <button class="action-btn quick-view-btn" title="Quick View">
+                                                <i class="far fa-eye"></i>
+                                            </button>
+                                            <button class="action-btn compare-btn" title="Compare">
+                                                <i class="fas fa-exchange-alt"></i>
+                                            </button>
+                                        </div>
+                                        <button class="btn btn-primary add-to-cart-btn">
+                                            <i class="fas fa-shopping-cart"></i>
+                                            Add to Cart
+                                        </button>
+                                    </div>
+                                    <div class="product-content">
+                                        <h3 class="product-title">
+                                            <a href="product.html">Smart Watch Series 5</a>
+                                        </h3>
+                                        <div class="product-price">
+                                            <span class="current-price">$199.99</span>
+                                        </div>
+                                        <div class="product-rating">
+                                            <div class="stars">
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                            </div>
+                                            <span class="rating-count">(47)</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Other tabs content would go here -->
+                    </div>
+                </div>
+                
+                <div class="text-center mt-5">
+                    <a href="shop.html" class="btn btn-outline-primary btn-lg">
+                        View All Products
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Promo Banner -->
+        <section class="promo-banner">
+            <div class="container">
+                <div class="banner-grid">
+                    <div class="banner-item large">
+                        <div class="banner-content">
+                            <h3>Big Discount on Electronics</h3>
+                            <p>Get up to 40% OFF on all gadgets</p>
+                            <a href="electronics.html" class="btn btn-light">Shop Now</a>
+                        </div>
+                    </div>
+                    
+                    <div class="banner-item">
+                        <div class="banner-content">
+                            <h4>New Collection</h4>
+                            <p>Latest fashion trends</p>
+                            <a href="category.html" class="btn btn-outline-light">Discover</a>
+                        </div>
+                    </div>
+                    
+                    <div class="banner-item">
+                        <div class="banner-content">
+                            <h4>Free Shipping</h4>
+                            <p>On orders over $99</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Special Offer -->
+        <section class="offer-section">
+            <div class="container">
+                <div class="offer-card">
+                    <div class="offer-content">
+                        <h2>Limited Time Offer</h2>
+                        <p>New Apple Smart Watch with 25% Discount</p>
+                        <div class="offer-timer">
+                            <div class="timer-item">
+                                <span class="timer-number" id="days">00</span>
+                                <span class="timer-label">Days</span>
+                            </div>
+                            <div class="timer-item">
+                                <span class="timer-number" id="hours">00</span>
+                                <span class="timer-label">Hours</span>
+                            </div>
+                            <div class="timer-item">
+                                <span class="timer-number" id="minutes">00</span>
+                                <span class="timer-label">Minutes</span>
+                            </div>
+                            <div class="timer-item">
+                                <span class="timer-number" id="seconds">00</span>
+                                <span class="timer-label">Seconds</span>
+                            </div>
+                        </div>
+                        <a href="product.html" class="btn btn-primary btn-lg">Buy Now</a>
+                    </div>
+                    <div class="offer-image">
+                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Apple Watch">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonials-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Customer Reviews</h2>
+                    <p class="section-subtitle">What our customers say about us</p>
+                </div>
+                
+                <div class="testimonials-slider">
+                    <!-- Testimonial 1 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"Excellent shopping experience, high-quality products and very fast delivery. Will definitely shop again!"</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="John Smith">
+                            <div class="author-info">
+                                <h4>John Smith</h4>
+                                <span>Customer since 2023</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Testimonial 2 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"Great selection of products at reasonable prices. Customer service is responsive and helpful."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1494790108755-2616b786d4d9?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Sarah Johnson">
+                            <div class="author-info">
+                                <h4>Sarah Johnson</h4>
+                                <span>Customer since 2022</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Testimonial 3 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"The best online store I've ever used. Products are exactly as described and delivery is super fast."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Michael Brown">
+                            <div class="author-info">
+                                <h4>Michael Brown</h4>
+                                <span>Customer since 2021</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Brands -->
+<section class="brands-section">
+    <div class="container">
+        <div class="brands-slider">
+            <div class="brand-item">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Logo_NIKE.svg/1200px-Logo_NIKE.svg.png" 
+                     alt="Nike" loading="lazy">
+            </div>
+            <div class="brand-item">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Adidas_Logo.svg/2560px-Adidas_Logo.svg.png" 
+                     alt="Adidas" loading="lazy">
+            </div>
+            <div class="brand-item">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Apple_logo_black.svg/1667px-Apple_logo_black.svg.png" 
+                     alt="Apple" loading="lazy">
+            </div>
+        
+            <div class="brand-item">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Sony_logo.svg/2560px-Sony_logo.svg.png" 
+                     alt="Sony" loading="lazy">
+            </div>
+          
+        </div>
+    </div>
+</section>
+        <!-- Newsletter -->
+        <section class="newsletter-section">
+            <div class="container">
+                <div class="newsletter-card">
+                    <div class="newsletter-content">
+                        <h3>Subscribe to Our Newsletter</h3>
+                        <p>Be the first to know about offers and new products</p>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="Your email address" required>
+                            <button type="submit" class="btn btn-primary">
+                                Subscribe
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <!-- Footer Top -->
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col">
+                        <div class="footer-logo">
+                            <img src="https://via.placeholder.com/150x50/ffffff/2563eb?text=THE+SHOP" alt="THE Shop">
+                        </div>
+                        <p class="footer-desc">
+                            Premium online store offering the best products at competitive prices with exceptional customer service.
+                        </p>
+                        <div class="footer-social">
+                            <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                    
+                    <div class="footer-col">
+                        <h4 class="footer-title">Quick Links</h4>
+                        <ul class="footer-links">
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="contact.html">Contact Us</a></li>
+                            <li><a href="faq.html">FAQs</a></li>
+                            <li><a href="privacy.html">Privacy Policy</a></li>
+                            <li><a href="terms.html">Terms & Conditions</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-col">
+                        <h4 class="footer-title">Customer Service</h4>
+                        <ul class="footer-links">
+                            <li><a href="shipping.html">Shipping & Delivery</a></li>
+                            <li><a href="returns.html">Returns & Exchange</a></li>
+                            <li><a href="size-guide.html">Size Guide</a></li>
+                            <li><a href="payment-methods.html">Payment Methods</a></li>
+                            <li><a href="track-order.html">Track Your Order</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-col">
+                        <h4 class="footer-title">Contact Info</h4>
+                        <ul class="footer-contact">
+                            <li>
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>123 Main Street, New York, NY 10001</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-phone"></i>
+                                <span>+1 (555) 123-4567</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-envelope"></i>
+                                <span>info@theshop.com</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-clock"></i>
+                                <span>Mon - Fri: 9AM - 8PM EST</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <p class="copyright">
+                        © 2026 THE Shop. All Rights Reserved <span>by</span> Aya Salah.
+                    </p>
+                    
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+    
+    <script>
+        // JavaScript code remains the same as before
+        document.addEventListener('DOMContentLoaded', function() {
+            // Preloader
+            setTimeout(() => {
+                document.querySelector('.preloader').classList.add('loaded');
+            }, 1000);
+            
+            // Currency selector
+            document.getElementById('currencySelect').addEventListener('change', function(e) {
+                console.log('Currency changed to:', e.target.value);
+            });
+            
+            // Mobile menu toggle
+            document.querySelector('.mobile-menu-toggle').addEventListener('click', function() {
+                document.querySelector('.mobile-navigation').classList.add('active');
+                document.querySelector('.mobile-nav-overlay').classList.add('active');
+            });
+            
+            // Close mobile menu
+            document.querySelector('.close-mobile-nav').addEventListener('click', function() {
+                document.querySelector('.mobile-navigation').classList.remove('active');
+                document.querySelector('.mobile-nav-overlay').classList.remove('active');
+            });
+            
+            // Cart dropdown toggle
+            const cartLink = document.querySelector('.cart-link');
+            if (cartLink) {
+                cartLink.addEventListener('click', function(e) {
+                    if (window.innerWidth > 768) {
+                        e.preventDefault();
+                        document.querySelector('.cart-dropdown').classList.toggle('active');
+                    }
+                });
+            }
+            
+            // User dropdown toggle
+            document.querySelector('.user-btn').addEventListener('click', function() {
+                document.querySelector('.user-dropdown').classList.toggle('active');
+            });
+            
+            // Close dropdowns when clicking outside
+            document.addEventListener('click', function(e) {
+                if (!e.target.closest('.cart-wrapper')) {
+                    const cartDropdown = document.querySelector('.cart-dropdown');
+                    if (cartDropdown) cartDropdown.classList.remove('active');
+                }
+                if (!e.target.closest('.user-menu')) {
+                    document.querySelector('.user-dropdown').classList.remove('active');
+                }
+            });
+            
+            // Slider functionality
+            let currentSlide = 0;
+            const slides = document.querySelectorAll('.slide');
+            const dots = document.querySelectorAll('.dot');
+            
+            function showSlide(index) {
+                slides.forEach(slide => slide.classList.remove('active'));
+                dots.forEach(dot => dot.classList.remove('active'));
+                
+                slides[index].classList.add('active');
+                dots[index].classList.add('active');
+                currentSlide = index;
+            }
+            
+            // Next slide
+            const sliderNext = document.querySelector('.slider-next');
+            if (sliderNext) {
+                sliderNext.addEventListener('click', function() {
+                    let nextSlide = (currentSlide + 1) % slides.length;
+                    showSlide(nextSlide);
+                });
+            }
+            
+            // Previous slide
+            const sliderPrev = document.querySelector('.slider-prev');
+            if (sliderPrev) {
+                sliderPrev.addEventListener('click', function() {
+                    let prevSlide = (currentSlide - 1 + slides.length) % slides.length;
+                    showSlide(prevSlide);
+                });
+            }
+            
+            // Auto slide
+            if (slides.length > 0) {
+                setInterval(() => {
+                    let nextSlide = (currentSlide + 1) % slides.length;
+                    showSlide(nextSlide);
+                }, 5000);
+            }
+            
+            // Product tabs
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+                    this.classList.add('active');
+                    
+                    const tabId = this.getAttribute('data-tab');
+                    document.querySelectorAll('.tab-pane').forEach(pane => pane.classList.remove('active'));
+                    const activeTab = document.getElementById(tabId);
+                    if (activeTab) activeTab.classList.add('active');
+                });
+            });
+            
+            // Add to cart buttons
+            document.querySelectorAll('.add-to-cart-btn').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const cartCount = document.querySelector('.cart-count');
+                    if (cartCount) {
+                        let count = parseInt(cartCount.textContent);
+                        cartCount.textContent = count + 1;
+                    }
+                    
+                    // Animation
+                    this.innerHTML = '<i class="fas fa-check"></i> Added';
+                    this.classList.add('added');
+                    
+                    setTimeout(() => {
+                        this.innerHTML = '<i class="fas fa-shopping-cart"></i> Add to Cart';
+                        this.classList.remove('added');
+                    }, 2000);
+                });
+            });
+            
+            // Wishlist buttons
+            document.querySelectorAll('.wishlist-btn').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    this.classList.toggle('active');
+                    const icon = this.querySelector('i');
+                    if (this.classList.contains('active')) {
+                        icon.classList.remove('far');
+                        icon.classList.add('fas');
+                        // Update wishlist count
+                        const wishlistCount = document.querySelector('.wishlist-count');
+                        if (wishlistCount) {
+                            let count = parseInt(wishlistCount.textContent);
+                            wishlistCount.textContent = count + 1;
+                        }
+                    } else {
+                        icon.classList.remove('fas');
+                        icon.classList.add('far');
+                        // Update wishlist count
+                        const wishlistCount = document.querySelector('.wishlist-count');
+                        if (wishlistCount) {
+                            let count = parseInt(wishlistCount.textContent);
+                            wishlistCount.textContent = Math.max(0, count - 1);
+                        }
+                    }
+                });
+            });
+            
+            // Countdown timer
+            function updateCountdown() {
+                const countdownDate = new Date();
+                countdownDate.setDate(countdownDate.getDate() + 3); // 3 days from now
+                
+                const now = new Date().getTime();
+                const distance = countdownDate - now;
+                
+                if (distance < 0) return;
+                
+                const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+                
+                const daysEl = document.getElementById('days');
+                const hoursEl = document.getElementById('hours');
+                const minutesEl = document.getElementById('minutes');
+                const secondsEl = document.getElementById('seconds');
+                
+                if (daysEl) daysEl.textContent = days.toString().padStart(2, '0');
+                if (hoursEl) hoursEl.textContent = hours.toString().padStart(2, '0');
+                if (minutesEl) minutesEl.textContent = minutes.toString().padStart(2, '0');
+                if (secondsEl) secondsEl.textContent = seconds.toString().padStart(2, '0');
+            }
+            
+            setInterval(updateCountdown, 1000);
+            updateCountdown();
+            
+            // Back to top button
+            const backToTopButton = document.querySelector('.back-to-top');
+            
+            window.addEventListener('scroll', function() {
+                if (backToTopButton) {
+                    if (window.pageYOffset > 300) {
+                        backToTopButton.classList.add('visible');
+                    } else {
+                        backToTopButton.classList.remove('visible');
+                    }
+                }
+            });
+            
+            if (backToTopButton) {
+                backToTopButton.addEventListener('click', function() {
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                });
+            }
+            
+            // Mega menu hover effect
+            document.querySelectorAll('.mega-menu-item').forEach(item => {
+                item.addEventListener('mouseenter', function() {
+                    const megaMenu = this.querySelector('.mega-menu');
+                    if (megaMenu) megaMenu.classList.add('active');
+                });
+                item.addEventListener('mouseleave', function() {
+                    const megaMenu = this.querySelector('.mega-menu');
+                    if (megaMenu) megaMenu.classList.remove('active');
+                });
+            });
+            
+            // Remove item from cart
+            document.querySelectorAll('.remove-item').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const cartItem = this.closest('.cart-item');
+                    if (cartItem) {
+                        cartItem.style.opacity = '0';
+                        setTimeout(() => {
+                            cartItem.remove();
+                            // Update cart total
+                            const cartTotal = document.querySelector('.cart-count');
+                            if (cartTotal) {
+                                let count = parseInt(cartTotal.textContent);
+                                cartTotal.textContent = Math.max(0, count - 1);
+                            }
+                        }, 300);
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
